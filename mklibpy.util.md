@@ -1,6 +1,6 @@
 # Introduction
 
-General utility
+mklibpy.util.collection - General utility
 
 # List of contents
 
