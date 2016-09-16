@@ -21,11 +21,6 @@ Reference|Description
 [[mklibpy.data]]|
 [[mklibpy.error]]|Errors used in the mklibpy package
 
-
-## Functions
-
-## Classes
-
 ## Variables
 
 Name|Description
